@@ -1,38 +1,44 @@
-# Student Management System (SQL)
+SQL Student Management System
 
-A relational database project built using MySQL to demonstrate primary keys, foreign keys, joins, grouping, and subqueries.
+A relational database project built using MySQL to demonstrate database design, primary and foreign keys, joins, grouping, and subqueries.
 
-## Database Schema
+Project Overview
 
-- Departments
-- Students
-- Courses
-- Enrollments
+This project simulates a college student management database with four related tables:
 
-## Concepts Used
+Departments
+Students
+Courses
+Enrollments
 
-- Primary Key
-- Foreign Key
-- Composite Primary Key
-- INNER JOIN
-- GROUP BY
-- HAVING
-- Subqueries
-- Correlated Subqueries
+The database stores student information, course details, department data, and student enrollments.
 
-## How to Run
-
-1. Open MySQL.
-2. Run `schema.sql`.
-3. Run `sample_data.sql`.
-4. Explore the queries in `queries.sql`.
-
-## Sample Query
-
-```sql
+Database Schema
+Table	Purpose
+Departments	Stores department names
+Students	Stores student records and CGPA
+Courses	Stores courses offered by departments
+Enrollments	Links students with courses and grades
+SQL Concepts Demonstrated
+Primary Keys
+Foreign Keys
+Composite Primary Key
+INNER JOIN
+GROUP BY
+HAVING
+Subqueries
+Correlated Subqueries
+Files Included
+schema.sql – Creates the database and tables
+sample_data.sql – Inserts sample records
+queries.sql – Collection of interview-style SQL queries
+README.md – Project documentation
+Sample Query
 SELECT S.Name, D.DeptName, S.CGPA
 FROM Students S
 JOIN Departments D USING (DeptID);
-```
+Author
 
-Created by Dylan Baptist as part of an AI & Data Science learning portfolio.
+Dylan Baptist
+
+AI & Data Science Student
